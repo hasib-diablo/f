@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/dare", "destination": "/api/dare" }
+  ]
+}
